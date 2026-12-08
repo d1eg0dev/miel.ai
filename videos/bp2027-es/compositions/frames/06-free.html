@@ -1,0 +1,55 @@
+<template>
+<div id="root" data-composition-id="06-free" data-start="0" data-duration="5" data-width="1080" data-height="1920">
+<style>
+@font-face{font-family:'Inter';font-style:normal;font-weight:100 900;src:url("assets/fonts/captured-UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa1ZL7W0Q5nw.woff2") format('woff2');}
+#root{position:relative;width:1080px;height:1920px;overflow:hidden;font-family:'Inter',sans-serif;color:#141412}
+.f06free-bg{position:absolute;inset:0;background:#FBFAF8}
+.f06free-lab{font-size:22px;letter-spacing:6px;text-transform:uppercase;color:#8A7040;font-weight:500}
+.f06free-hair{height:2px;background:#B69455;transform-origin:left center}
+.f06free-l{font-weight:200} .f06free-b{font-weight:600}
+
+#g-wrap{position:absolute;left:100px;right:100px;top:560px}
+#g-year{font-size:30px;letter-spacing:8px;color:#8A7040;font-weight:500}
+#g-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin:36px 0 70px}
+.g-m{position:relative;height:120px;border-radius:24px;background:#F1EEE8;display:flex;align-items:center;justify-content:center;font-size:34px;font-weight:500;color:#4F4C47;overflow:hidden}
+.g-fill{position:absolute;inset:0;background:#B69455;opacity:0}
+.g-m span{position:relative}
+.g-t{font-size:84px;letter-spacing:-2.5px;line-height:1.12}
+#g-note{font-size:28px;color:#75736E;margin-top:30px}
+
+</style>
+<div id="f06free-ground" class="clip f06free-bg" data-start="0" data-duration="5" data-track-index="0"></div>
+<div id="f06free-content" class="clip" data-start="0" data-duration="5" data-track-index="1" style="position:absolute;inset:0">
+<div id="g-wrap"><div id="g-year">2027</div><div id="g-grid"><div class="g-m" id="g-m0"><div class="g-fill" id="g-f0"></div><span>E</span></div><div class="g-m" id="g-m1"><div class="g-fill" id="g-f1"></div><span>F</span></div><div class="g-m" id="g-m2"><div class="g-fill" id="g-f2"></div><span>M</span></div><div class="g-m" id="g-m3"><div class="g-fill" id="g-f3"></div><span>A</span></div><div class="g-m" id="g-m4"><div class="g-fill" id="g-f4"></div><span>M</span></div><div class="g-m" id="g-m5"><div class="g-fill" id="g-f5"></div><span>J</span></div><div class="g-m" id="g-m6"><div class="g-fill" id="g-f6"></div><span>J</span></div><div class="g-m" id="g-m7"><div class="g-fill" id="g-f7"></div><span>A</span></div><div class="g-m" id="g-m8"><div class="g-fill" id="g-f8"></div><span>S</span></div><div class="g-m" id="g-m9"><div class="g-fill" id="g-f9"></div><span>O</span></div><div class="g-m" id="g-m10"><div class="g-fill" id="g-f10"></div><span>N</span></div><div class="g-m" id="g-m11"><div class="g-fill" id="g-f11"></div><span>D</span></div></div>
+<div class="g-t f06free-l" id="g-1">Empieza el año con</div><div class="g-t f06free-b" id="g-2">3 meses gratis.</div><div id="g-note">Plan anual · primeras propiedades</div></div>
+</div>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.14.2/dist/gsap.min.js"></script>
+<script>
+(function(){
+window.__timelines=window.__timelines||{};
+const tl=gsap.timeline({paused:true});
+tl.fromTo("#g-year",{opacity:0},{opacity:1,duration:0.5},0);
+tl.fromTo("#g-m0",{opacity:0,y:14},{opacity:1,y:0,duration:0.4,ease:"power2.out"},0.10);
+tl.fromTo("#g-m1",{opacity:0,y:14},{opacity:1,y:0,duration:0.4,ease:"power2.out"},0.14);
+tl.fromTo("#g-m2",{opacity:0,y:14},{opacity:1,y:0,duration:0.4,ease:"power2.out"},0.18);
+tl.fromTo("#g-m3",{opacity:0,y:14},{opacity:1,y:0,duration:0.4,ease:"power2.out"},0.22);
+tl.fromTo("#g-m4",{opacity:0,y:14},{opacity:1,y:0,duration:0.4,ease:"power2.out"},0.26);
+tl.fromTo("#g-m5",{opacity:0,y:14},{opacity:1,y:0,duration:0.4,ease:"power2.out"},0.30);
+tl.fromTo("#g-m6",{opacity:0,y:14},{opacity:1,y:0,duration:0.4,ease:"power2.out"},0.34);
+tl.fromTo("#g-m7",{opacity:0,y:14},{opacity:1,y:0,duration:0.4,ease:"power2.out"},0.38);
+tl.fromTo("#g-m8",{opacity:0,y:14},{opacity:1,y:0,duration:0.4,ease:"power2.out"},0.42);
+tl.fromTo("#g-m9",{opacity:0,y:14},{opacity:1,y:0,duration:0.4,ease:"power2.out"},0.46);
+tl.fromTo("#g-m10",{opacity:0,y:14},{opacity:1,y:0,duration:0.4,ease:"power2.out"},0.50);
+tl.fromTo("#g-m11",{opacity:0,y:14},{opacity:1,y:0,duration:0.4,ease:"power2.out"},0.54);
+tl.fromTo("#g-f0",{opacity:0},{opacity:1,duration:0.35},1.30);tl.fromTo("#g-m0 span",{color:"#4F4C47"},{color:"#FFFFFF",duration:0.3},1.30);
+tl.fromTo("#g-f1",{opacity:0},{opacity:1,duration:0.35},1.60);tl.fromTo("#g-m1 span",{color:"#4F4C47"},{color:"#FFFFFF",duration:0.3},1.60);
+tl.fromTo("#g-f2",{opacity:0},{opacity:1,duration:0.35},1.90);tl.fromTo("#g-m2 span",{color:"#4F4C47"},{color:"#FFFFFF",duration:0.3},1.90);
+tl.fromTo("#g-1",{opacity:0,y:24},{opacity:1,y:0,duration:1.1,ease:"power3.out"},2.3);
+tl.fromTo("#g-2",{opacity:0,y:24},{opacity:1,y:0,duration:1.1,ease:"power3.out"},2.9);
+tl.fromTo("#g-note",{opacity:0},{opacity:1,duration:0.7},3.5);
+
+window.__timelines["06-free"]=tl;
+})();
+</script>
+</div>
+</template>

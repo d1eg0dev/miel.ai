@@ -1,0 +1,33 @@
+<template>
+<div id="root" data-composition-id="01-january" data-start="0" data-duration="3.5" data-width="1080" data-height="1920">
+<style>
+@font-face{font-family:'Inter';font-style:normal;font-weight:100 900;src:url("assets/fonts/captured-UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa1ZL7W0Q5nw.woff2") format('woff2');}
+#root{position:relative;width:1080px;height:1920px;overflow:hidden;font-family:'Inter',sans-serif;color:#141412}
+.f01january-bg{position:absolute;inset:0;background:#FBFAF8}
+.f01january-lab{font-size:22px;letter-spacing:6px;text-transform:uppercase;color:#8A7040;font-weight:500}
+.f01january-hair{height:2px;background:#B69455;transform-origin:left center}
+.f01january-l{font-weight:200} .f01january-b{font-weight:600}
+
+#a-wrap{position:absolute;left:100px;right:100px;top:820px}
+.a-t{font-size:88px;letter-spacing:-2.5px;line-height:1.12}
+
+</style>
+<div id="f01january-ground" class="clip f01january-bg" data-start="0" data-duration="3.5" data-track-index="0"></div>
+<div id="f01january-content" class="clip" data-start="0" data-duration="3.5" data-track-index="1" style="position:absolute;inset:0">
+<div id="a-wrap"><div id="a-hair" class="f01january-hair" style="width:110px;margin-bottom:44px"></div>
+<div class="a-t f01january-l" id="a-1">Cada enero,</div><div class="a-t f01january-b" id="a-2">el mismo propósito.</div></div>
+</div>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.14.2/dist/gsap.min.js"></script>
+<script>
+(function(){
+window.__timelines=window.__timelines||{};
+const tl=gsap.timeline({paused:true});
+tl.fromTo("#a-hair",{scaleX:0},{scaleX:1,duration:0.8,ease:"power2.inOut"},0.05);
+tl.fromTo("#a-1",{opacity:0,y:24},{opacity:1,y:0,duration:1.1,ease:"power3.out"},0.3);
+tl.fromTo("#a-2",{opacity:0,y:24},{opacity:1,y:0,duration:1.1,ease:"power3.out"},1.2);
+
+window.__timelines["01-january"]=tl;
+})();
+</script>
+</div>
+</template>

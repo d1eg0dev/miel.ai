@@ -1,0 +1,1224 @@
+{
+  "ok": true,
+  "strict": false,
+  "browserSkipped": false,
+  "lint": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 1,
+    "infoCount": 0,
+    "findings": [
+      {
+        "code": "gsap_repeated_fromto_without_baseline",
+        "severity": "warning",
+        "message": "4 tl.fromTo() calls target \"proxy (unresolved DOM association)\" with no stable baseline. The last-authored fromTo \"from\" values become the element's resting state for any seek before the first tween actually runs, because GSAP applies fromTo from-values at authoring time (immediateRender), not at tween position.",
+        "selector": "proxy (unresolved DOM association)",
+        "dataAttributes": {},
+        "sourceFile": "/home/user/miel.ai/videos/bp2027-en/compositions/frames/03-calc.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Add `immediateRender: false` to every fromTo except the earliest-positioned one (at 0.6s), so pre-first-tween seeks keep its \"from\" values. A hiding `tl.set(..., 0)` baseline trips gsap_timeline_set_initial_hide, and a `gsap.set` authored before the fromTo calls is overwritten by them."
+      }
+    ],
+    "filesScanned": 9
+  },
+  "runtime": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": []
+  },
+  "layout": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 21,
+    "infoCount": 1,
+    "findings": [
+      {
+        "code": "content_overlap",
+        "severity": "warning",
+        "time": 25.833,
+        "selector": "#g-m9 > span:nth-of-type(1)",
+        "message": "Two text blocks overlap and may render unreadable.",
+        "rect": {
+          "left": 414.95,
+          "top": 943.5,
+          "right": 441.03,
+          "bottom": 984.5,
+          "width": 26.08,
+          "height": 41
+        },
+        "containerSelector": "#h-cta",
+        "text": "O",
+        "fixHint": "Give each block its own zone, or put data-layout-allow-overlap on the text or on a container inside the scene. A marker on the scene root does not apply. Decoration nobody needs to read can take data-layout-ignore.",
+        "dataAttributes": {},
+        "sourceFile": "compositions/frames/06-free.html",
+        "bbox": {
+          "x": 414.95,
+          "y": 943.5,
+          "width": 26.08,
+          "height": 41
+        },
+        "firstSeen": 25.804,
+        "lastSeen": 25.833,
+        "occurrences": 2,
+        "heldMs": 28.999999999999915,
+        "times": [
+          25.804,
+          25.833
+        ]
+      },
+      {
+        "code": "content_overlap",
+        "severity": "warning",
+        "time": 25.833,
+        "selector": "#g-m10 > span:nth-of-type(1)",
+        "message": "Two text blocks overlap and may render unreadable.",
+        "rect": {
+          "left": 639.14,
+          "top": 943.5,
+          "right": 664.86,
+          "bottom": 984.5,
+          "width": 25.72,
+          "height": 41
+        },
+        "containerSelector": "#h-cta",
+        "text": "N",
+        "fixHint": "Give each block its own zone, or put data-layout-allow-overlap on the text or on a container inside the scene. A marker on the scene root does not apply. Decoration nobody needs to read can take data-layout-ignore.",
+        "dataAttributes": {},
+        "sourceFile": "compositions/frames/06-free.html",
+        "bbox": {
+          "x": 639.14,
+          "y": 943.5,
+          "width": 25.72,
+          "height": 41
+        },
+        "firstSeen": 25.804,
+        "lastSeen": 25.833,
+        "occurrences": 2,
+        "heldMs": 28.999999999999915,
+        "times": [
+          25.804,
+          25.833
+        ]
+      },
+      {
+        "selector": "#a-1",
+        "dataAttributes": {},
+        "sourceFile": "compositions/frames/01-january.html",
+        "bbox": {
+          "x": 100,
+          "y": 862,
+          "width": 566.53,
+          "height": 106
+        },
+        "time": 1.722,
+        "rect": {
+          "left": 100,
+          "top": 862,
+          "right": 666.53,
+          "bottom": 968,
+          "width": 566.53,
+          "height": 106
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "Every January,",
+        "message": "<div> \"Every January,\" is outside the safe area: TikTok (left edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 1.722,
+        "lastSeen": 1.722,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          1.722
+        ]
+      },
+      {
+        "selector": "#a-2",
+        "dataAttributes": {},
+        "sourceFile": "compositions/frames/01-january.html",
+        "bbox": {
+          "x": 100,
+          "y": 962.67,
+          "width": 815.09,
+          "height": 106
+        },
+        "time": 1.722,
+        "rect": {
+          "left": 100,
+          "top": 962.67,
+          "right": 915.09,
+          "bottom": 1068.67,
+          "width": 815.09,
+          "height": 106
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "the same resolution.",
+        "message": "<div> \"the same resolution.\" is outside the safe area: TikTok (left and right edges), YouTube Shorts (right edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 1.722,
+        "lastSeen": 1.722,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          1.722
+        ]
+      },
+      {
+        "selector": "#b-1",
+        "dataAttributes": {},
+        "sourceFile": "compositions/frames/02-keep.html",
+        "bbox": {
+          "x": 100,
+          "y": 862,
+          "width": 717.53,
+          "height": 106
+        },
+        "time": 5.167,
+        "rect": {
+          "left": 100,
+          "top": 862,
+          "right": 817.53,
+          "bottom": 968,
+          "width": 717.53,
+          "height": 106
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "Keep more of what",
+        "message": "<div> \"Keep more of what\" is outside the safe area: TikTok (left and right edges).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 5.167,
+        "lastSeen": 5.167,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          5.167
+        ]
+      },
+      {
+        "selector": "#b-2",
+        "dataAttributes": {},
+        "sourceFile": "compositions/frames/02-keep.html",
+        "bbox": {
+          "x": 100,
+          "y": 960.55,
+          "width": 725.61,
+          "height": 106
+        },
+        "time": 5.167,
+        "rect": {
+          "left": 100,
+          "top": 960.55,
+          "right": 825.61,
+          "bottom": 1066.55,
+          "width": 725.61,
+          "height": 106
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "your house earns.",
+        "message": "<div> \"your house earns.\" is outside the safe area: TikTok (left and right edges).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 5.167,
+        "lastSeen": 5.167,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          5.167
+        ]
+      },
+      {
+        "selector": "#c-rate",
+        "dataAttributes": {},
+        "sourceFile": "compositions/frames/03-calc.html",
+        "bbox": {
+          "x": 837.36,
+          "y": 351.72,
+          "width": 110.63,
+          "height": 54.26
+        },
+        "time": 8.611,
+        "rect": {
+          "left": 837.36,
+          "top": 351.72,
+          "right": 947.99,
+          "bottom": 405.98,
+          "width": 110.63,
+          "height": 54.26
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "$200",
+        "message": "<span> \"$200\" is outside the safe area: YouTube Shorts (right edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 8.611,
+        "lastSeen": 12.056,
+        "occurrences": 2,
+        "heldMs": 0,
+        "times": [
+          8.611,
+          12.056
+        ]
+      },
+      {
+        "selector": "#c-n",
+        "dataAttributes": {},
+        "sourceFile": "compositions/frames/03-calc.html",
+        "bbox": {
+          "x": 902.13,
+          "y": 484.37,
+          "width": 45.86,
+          "height": 54.26
+        },
+        "time": 8.611,
+        "rect": {
+          "left": 902.13,
+          "top": 484.37,
+          "right": 947.99,
+          "bottom": 538.63,
+          "width": 45.86,
+          "height": 54.26
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "10",
+        "message": "<span> \"10\" is outside the safe area: YouTube Shorts (right edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 8.611,
+        "lastSeen": 12.056,
+        "occurrences": 2,
+        "heldMs": 0,
+        "times": [
+          8.611,
+          12.056
+        ]
+      },
+      {
+        "selector": "#c-lost",
+        "dataAttributes": {},
+        "sourceFile": "compositions/frames/03-calc.html",
+        "bbox": {
+          "x": 687.68,
+          "y": 844.28,
+          "width": 262.91,
+          "height": 102.14
+        },
+        "time": 12.056,
+        "rect": {
+          "left": 687.68,
+          "top": 844.28,
+          "right": 950.59,
+          "bottom": 946.42,
+          "width": 262.91,
+          "height": 102.14
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "$3,600",
+        "message": "<div> \"$3,600\" is outside the safe area: TikTok (right edge), YouTube Shorts (right edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 12.056,
+        "lastSeen": 12.056,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          12.056
+        ]
+      },
+      {
+        "selector": "#c-bpv",
+        "dataAttributes": {},
+        "sourceFile": "compositions/frames/03-calc.html",
+        "bbox": {
+          "x": 841.98,
+          "y": 970.69,
+          "width": 108.61,
+          "height": 54.61
+        },
+        "time": 12.056,
+        "rect": {
+          "left": 841.98,
+          "top": 970.69,
+          "right": 950.59,
+          "bottom": 1025.3,
+          "width": 108.61,
+          "height": 54.61
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "$795",
+        "message": "<div> \"$795\" is outside the safe area: TikTok (right edge), YouTube Shorts (right edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 12.056,
+        "lastSeen": 12.056,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          12.056
+        ]
+      },
+      {
+        "selector": "#c-keep",
+        "dataAttributes": {},
+        "sourceFile": "compositions/frames/03-calc.html",
+        "bbox": {
+          "x": 169.86,
+          "y": 1136.97,
+          "width": 291.65,
+          "height": 135.51
+        },
+        "time": 12.056,
+        "rect": {
+          "left": 169.86,
+          "top": 1136.97,
+          "right": 461.51,
+          "bottom": 1272.48,
+          "width": 291.65,
+          "height": 135.51
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "$1,182",
+        "message": "<div> \"$1,182\" is outside the safe area: TikTok (bottom edge), Instagram Reels (bottom edge), YouTube Shorts (bottom edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 12.056,
+        "lastSeen": 12.056,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          12.056
+        ]
+      },
+      {
+        "selector": "#d-1",
+        "dataAttributes": {},
+        "sourceFile": "compositions/frames/04-yours.html",
+        "bbox": {
+          "x": 100,
+          "y": 756,
+          "width": 485.33,
+          "height": 126
+        },
+        "time": 15.5,
+        "rect": {
+          "left": 100,
+          "top": 756,
+          "right": 585.33,
+          "bottom": 882,
+          "width": 485.33,
+          "height": 126
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "Your page.",
+        "message": "<div> \"Your page.\" is outside the safe area: TikTok (left edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 15.5,
+        "lastSeen": 15.5,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          15.5
+        ]
+      },
+      {
+        "selector": "#d-2",
+        "dataAttributes": {},
+        "sourceFile": "compositions/frames/04-yours.html",
+        "bbox": {
+          "x": 100,
+          "y": 874.97,
+          "width": 553.88,
+          "height": 126
+        },
+        "time": 15.5,
+        "rect": {
+          "left": 100,
+          "top": 874.97,
+          "right": 653.88,
+          "bottom": 1000.97,
+          "width": 553.88,
+          "height": 126
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "Your guests.",
+        "message": "<div> \"Your guests.\" is outside the safe area: TikTok (left edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 15.5,
+        "lastSeen": 15.5,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          15.5
+        ]
+      },
+      {
+        "selector": "#e-2",
+        "dataAttributes": {},
+        "sourceFile": "compositions/frames/05-live.html",
+        "bbox": {
+          "x": 100,
+          "y": 955.78,
+          "width": 623.97,
+          "height": 126
+        },
+        "time": 18.944,
+        "rect": {
+          "left": 100,
+          "top": 955.78,
+          "right": 723.97,
+          "bottom": 1081.78,
+          "width": 623.97,
+          "height": 126
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "the same day.",
+        "message": "<div> \"the same day.\" is outside the safe area: TikTok (left edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 18.944,
+        "lastSeen": 18.944,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          18.944
+        ]
+      },
+      {
+        "selector": "#g-year",
+        "dataAttributes": {},
+        "sourceFile": "compositions/frames/06-free.html",
+        "bbox": {
+          "x": 100,
+          "y": 560,
+          "width": 105.48,
+          "height": 36
+        },
+        "time": 22.389,
+        "rect": {
+          "left": 100,
+          "top": 560,
+          "right": 205.48,
+          "bottom": 596,
+          "width": 105.48,
+          "height": 36
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "2027",
+        "message": "<div> \"2027\" is outside the safe area: TikTok (left edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 22.389,
+        "lastSeen": 25.833,
+        "occurrences": 2,
+        "heldMs": 0,
+        "times": [
+          22.389,
+          25.833
+        ]
+      },
+      {
+        "selector": "#g-m3 > span:nth-of-type(1)",
+        "dataAttributes": {},
+        "sourceFile": "compositions/frames/06-free.html",
+        "bbox": {
+          "x": 863.94,
+          "y": 671.5,
+          "width": 24.11,
+          "height": 41
+        },
+        "time": 22.389,
+        "rect": {
+          "left": 863.94,
+          "top": 671.5,
+          "right": 888.05,
+          "bottom": 712.5,
+          "width": 24.11,
+          "height": 41
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "A",
+        "message": "<span> \"A\" is outside the safe area: YouTube Shorts (right edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 22.389,
+        "lastSeen": 25.833,
+        "occurrences": 2,
+        "heldMs": 0,
+        "times": [
+          22.389,
+          25.833
+        ]
+      },
+      {
+        "selector": "#g-m7 > span:nth-of-type(1)",
+        "dataAttributes": {},
+        "sourceFile": "compositions/frames/06-free.html",
+        "bbox": {
+          "x": 863.94,
+          "y": 807.5,
+          "width": 24.11,
+          "height": 41
+        },
+        "time": 22.389,
+        "rect": {
+          "left": 863.94,
+          "top": 807.5,
+          "right": 888.05,
+          "bottom": 848.5,
+          "width": 24.11,
+          "height": 41
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "A",
+        "message": "<span> \"A\" is outside the safe area: TikTok (right edge), YouTube Shorts (right edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 22.389,
+        "lastSeen": 25.833,
+        "occurrences": 2,
+        "heldMs": 0,
+        "times": [
+          22.389,
+          25.833
+        ]
+      },
+      {
+        "selector": "#g-m11 > span:nth-of-type(1)",
+        "dataAttributes": {},
+        "sourceFile": "compositions/frames/06-free.html",
+        "bbox": {
+          "x": 863.72,
+          "y": 943.5,
+          "width": 24.55,
+          "height": 41
+        },
+        "time": 22.389,
+        "rect": {
+          "left": 863.72,
+          "top": 943.5,
+          "right": 888.27,
+          "bottom": 984.5,
+          "width": 24.55,
+          "height": 41
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "D",
+        "message": "<span> \"D\" is outside the safe area: TikTok (right edge), YouTube Shorts (right edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 22.389,
+        "lastSeen": 25.833,
+        "occurrences": 2,
+        "heldMs": 0,
+        "times": [
+          22.389,
+          25.833
+        ]
+      },
+      {
+        "selector": "#g-1",
+        "dataAttributes": {},
+        "sourceFile": "compositions/frames/06-free.html",
+        "bbox": {
+          "x": 100,
+          "y": 1090,
+          "width": 643.53,
+          "height": 101
+        },
+        "time": 25.833,
+        "rect": {
+          "left": 100,
+          "top": 1090,
+          "right": 743.53,
+          "bottom": 1191,
+          "width": 643.53,
+          "height": 101
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "Start the year with",
+        "message": "<div> \"Start the year with\" is outside the safe area: TikTok (left edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 25.833,
+        "lastSeen": 25.833,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          25.833
+        ]
+      },
+      {
+        "selector": "#g-2",
+        "dataAttributes": {},
+        "sourceFile": "compositions/frames/06-free.html",
+        "bbox": {
+          "x": 100,
+          "y": 1184.08,
+          "width": 556.61,
+          "height": 101
+        },
+        "time": 25.833,
+        "rect": {
+          "left": 100,
+          "top": 1184.08,
+          "right": 656.61,
+          "bottom": 1285.08,
+          "width": 556.61,
+          "height": 101
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "3 months free.",
+        "message": "<div> \"3 months free.\" is outside the safe area: TikTok (left and bottom edges), Instagram Reels (bottom edge), YouTube Shorts (bottom edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 25.833,
+        "lastSeen": 25.833,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          25.833
+        ]
+      },
+      {
+        "selector": "#g-note",
+        "dataAttributes": {},
+        "sourceFile": "compositions/frames/06-free.html",
+        "bbox": {
+          "x": 100,
+          "y": 1312.16,
+          "width": 374.36,
+          "height": 34
+        },
+        "time": 25.833,
+        "rect": {
+          "left": 100,
+          "top": 1312.16,
+          "right": 474.36,
+          "bottom": 1346.16,
+          "width": 374.36,
+          "height": 34
+        },
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "text": "Annual plan · first properties",
+        "message": "<div> \"Annual plan · first properties\" is outside the safe area: TikTok (bottom edge), Instagram Reels (bottom edge), YouTube Shorts (bottom edge).",
+        "fixHint": "Move the text inside the safe area, or mark text meant to sit there with data-layout-allow-safe-zone.",
+        "firstSeen": 25.833,
+        "lastSeen": 25.833,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          25.833
+        ]
+      },
+      {
+        "code": "content_overlap",
+        "severity": "info",
+        "time": 3.291,
+        "selector": "#a-1",
+        "message": "Two text blocks overlap and may render unreadable.",
+        "rect": {
+          "left": 100,
+          "top": 862,
+          "right": 666.53,
+          "bottom": 968,
+          "width": 566.53,
+          "height": 106
+        },
+        "containerSelector": "#b-1",
+        "text": "Every January,",
+        "fixHint": "Give each block its own zone, or put data-layout-allow-overlap on the text or on a container inside the scene. A marker on the scene root does not apply. Decoration nobody needs to read can take data-layout-ignore.",
+        "dataAttributes": {},
+        "sourceFile": "compositions/frames/01-january.html",
+        "bbox": {
+          "x": 100,
+          "y": 862,
+          "width": 566.53,
+          "height": 106
+        },
+        "firstSeen": 3.291,
+        "lastSeen": 3.291,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          3.291
+        ]
+      }
+    ],
+    "duration": 31,
+    "samples": [
+      1.722,
+      5.167,
+      8.611,
+      12.056,
+      15.5,
+      18.944,
+      22.389,
+      25.833,
+      29.278
+    ],
+    "transitionSamples": [],
+    "transitionSamplesDropped": 0,
+    "tolerance": 2,
+    "totalIssueCount": 22,
+    "truncated": false,
+    "faceCheck": {
+      "ran": true,
+      "candidates": 0,
+      "faces": 0
+    }
+  },
+  "motion": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": [],
+    "enabled": false,
+    "samples": 0
+  },
+  "contrast": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 10,
+    "infoCount": 0,
+    "findings": [
+      {
+        "code": "contrast_aa_failure",
+        "severity": "warning",
+        "message": "Contrast is 2.99:1; WCAG AA requires 3:1.",
+        "text": "J",
+        "fg": "rgb(79,76,71)",
+        "bg": "rgb(182,148,85)",
+        "ratio": 2.99,
+        "requiredRatio": 3,
+        "suggestedColor": "rgb(78,75,70)",
+        "large": true,
+        "selector": "div > div:nth-of-type(6) > div > div:nth-of-type(2) > div > div:nth-of-type(2) > div:nth-of-type(1) > span",
+        "dataAttributes": {},
+        "sourceFile": "compositions/frames/06-free.html",
+        "bbox": {
+          "x": 194.21875,
+          "y": 671.5,
+          "width": 19.5625,
+          "height": 41
+        },
+        "time": 22.389,
+        "times": [
+          22.389
+        ]
+      },
+      {
+        "code": "contrast_aa_failure",
+        "severity": "warning",
+        "message": "Contrast is 2.99:1; WCAG AA requires 3:1.",
+        "text": "F",
+        "fg": "rgb(79,76,71)",
+        "bg": "rgb(182,148,85)",
+        "ratio": 2.99,
+        "requiredRatio": 3,
+        "suggestedColor": "rgb(78,75,70)",
+        "large": true,
+        "selector": "div > div:nth-of-type(6) > div > div:nth-of-type(2) > div > div:nth-of-type(2) > div:nth-of-type(2) > span",
+        "dataAttributes": {},
+        "sourceFile": "compositions/frames/06-free.html",
+        "bbox": {
+          "x": 417.96875,
+          "y": 671.5,
+          "width": 20.046875,
+          "height": 41
+        },
+        "time": 22.389,
+        "times": [
+          22.389
+        ]
+      },
+      {
+        "code": "contrast_aa_failure",
+        "severity": "warning",
+        "message": "Contrast is 2.99:1; WCAG AA requires 3:1.",
+        "text": "M",
+        "fg": "rgb(79,76,71)",
+        "bg": "rgb(182,148,85)",
+        "ratio": 2.99,
+        "requiredRatio": 3,
+        "suggestedColor": "rgb(78,75,70)",
+        "large": true,
+        "selector": "div > div:nth-of-type(6) > div > div:nth-of-type(2) > div > div:nth-of-type(2) > div:nth-of-type(3) > span",
+        "dataAttributes": {},
+        "sourceFile": "compositions/frames/06-free.html",
+        "bbox": {
+          "x": 636.484375,
+          "y": 671.5,
+          "width": 31.03125,
+          "height": 41
+        },
+        "time": 22.389,
+        "times": [
+          22.389
+        ]
+      },
+      {
+        "code": "contrast_aa_failure",
+        "severity": "warning",
+        "message": "Contrast is 2.99:1; WCAG AA requires 3:1.",
+        "text": "A",
+        "fg": "rgb(79,76,71)",
+        "bg": "rgb(182,148,85)",
+        "ratio": 2.99,
+        "requiredRatio": 3,
+        "suggestedColor": "rgb(78,75,70)",
+        "large": true,
+        "selector": "div > div:nth-of-type(6) > div > div:nth-of-type(2) > div > div:nth-of-type(2) > div:nth-of-type(4) > span",
+        "dataAttributes": {},
+        "sourceFile": "compositions/frames/06-free.html",
+        "bbox": {
+          "x": 863.9375,
+          "y": 671.5,
+          "width": 24.109375,
+          "height": 41
+        },
+        "time": 22.389,
+        "times": [
+          22.389
+        ]
+      },
+      {
+        "code": "contrast_aa_failure",
+        "severity": "warning",
+        "message": "Contrast is 2.99:1; WCAG AA requires 3:1.",
+        "text": "M",
+        "fg": "rgb(79,76,71)",
+        "bg": "rgb(182,148,85)",
+        "ratio": 2.99,
+        "requiredRatio": 3,
+        "suggestedColor": "rgb(78,75,70)",
+        "large": true,
+        "selector": "div > div:nth-of-type(6) > div > div:nth-of-type(2) > div > div:nth-of-type(2) > div:nth-of-type(5) > span",
+        "dataAttributes": {},
+        "sourceFile": "compositions/frames/06-free.html",
+        "bbox": {
+          "x": 188.484375,
+          "y": 807.5,
+          "width": 31.03125,
+          "height": 41
+        },
+        "time": 22.389,
+        "times": [
+          22.389
+        ]
+      },
+      {
+        "code": "contrast_aa_failure",
+        "severity": "warning",
+        "message": "Contrast is 2.99:1; WCAG AA requires 3:1.",
+        "text": "J",
+        "fg": "rgb(79,76,71)",
+        "bg": "rgb(182,148,85)",
+        "ratio": 2.99,
+        "requiredRatio": 3,
+        "suggestedColor": "rgb(78,75,70)",
+        "large": true,
+        "selector": "div > div:nth-of-type(6) > div > div:nth-of-type(2) > div > div:nth-of-type(2) > div:nth-of-type(6) > span",
+        "dataAttributes": {},
+        "sourceFile": "compositions/frames/06-free.html",
+        "bbox": {
+          "x": 418.21875,
+          "y": 807.5,
+          "width": 19.5625,
+          "height": 41
+        },
+        "time": 22.389,
+        "times": [
+          22.389
+        ]
+      },
+      {
+        "code": "contrast_aa_failure",
+        "severity": "warning",
+        "message": "Contrast is 2.99:1; WCAG AA requires 3:1.",
+        "text": "J",
+        "fg": "rgb(79,76,71)",
+        "bg": "rgb(182,148,85)",
+        "ratio": 2.99,
+        "requiredRatio": 3,
+        "suggestedColor": "rgb(78,75,70)",
+        "large": true,
+        "selector": "div > div:nth-of-type(6) > div > div:nth-of-type(2) > div > div:nth-of-type(2) > div:nth-of-type(7) > span",
+        "dataAttributes": {},
+        "sourceFile": "compositions/frames/06-free.html",
+        "bbox": {
+          "x": 642.21875,
+          "y": 807.5,
+          "width": 19.5625,
+          "height": 41
+        },
+        "time": 22.389,
+        "times": [
+          22.389
+        ]
+      },
+      {
+        "code": "contrast_aa_failure",
+        "severity": "warning",
+        "message": "Contrast is 2.99:1; WCAG AA requires 3:1.",
+        "text": "A",
+        "fg": "rgb(79,76,71)",
+        "bg": "rgb(182,148,85)",
+        "ratio": 2.99,
+        "requiredRatio": 3,
+        "suggestedColor": "rgb(78,75,70)",
+        "large": true,
+        "selector": "div > div:nth-of-type(6) > div > div:nth-of-type(2) > div > div:nth-of-type(2) > div:nth-of-type(8) > span",
+        "dataAttributes": {},
+        "sourceFile": "compositions/frames/06-free.html",
+        "bbox": {
+          "x": 863.9375,
+          "y": 807.5,
+          "width": 24.109375,
+          "height": 41
+        },
+        "time": 22.389,
+        "times": [
+          22.389
+        ]
+      },
+      {
+        "code": "contrast_aa_failure",
+        "severity": "warning",
+        "message": "Contrast is 2.99:1; WCAG AA requires 3:1.",
+        "text": "S",
+        "fg": "rgb(79,76,71)",
+        "bg": "rgb(182,148,85)",
+        "ratio": 2.99,
+        "requiredRatio": 3,
+        "suggestedColor": "rgb(78,75,70)",
+        "large": true,
+        "selector": "div > div:nth-of-type(6) > div > div:nth-of-type(2) > div > div:nth-of-type(2) > div:nth-of-type(9) > span",
+        "dataAttributes": {},
+        "sourceFile": "compositions/frames/06-free.html",
+        "bbox": {
+          "x": 193.015625,
+          "y": 943.5,
+          "width": 21.96875,
+          "height": 41
+        },
+        "time": 22.389,
+        "times": [
+          22.389
+        ]
+      },
+      {
+        "code": "contrast_aa_failure",
+        "severity": "warning",
+        "message": "Contrast is 1.99:1; WCAG AA requires 3:1.",
+        "text": "O",
+        "fg": "rgb(149,147,144)",
+        "bg": "rgb(221,207,181)",
+        "ratio": 1.99,
+        "requiredRatio": 3,
+        "suggestedColor": "rgb(118,116,114)",
+        "large": true,
+        "selector": "div > div:nth-of-type(6) > div > div:nth-of-type(2) > div > div:nth-of-type(2) > div:nth-of-type(10) > span",
+        "dataAttributes": {},
+        "sourceFile": "compositions/frames/06-free.html",
+        "bbox": {
+          "x": 414.953125,
+          "y": 943.5,
+          "width": 26.078125,
+          "height": 41
+        },
+        "time": 22.389,
+        "times": [
+          22.389
+        ]
+      }
+    ],
+    "enabled": true,
+    "samples": [
+      1.722,
+      8.611,
+      15.5,
+      22.389,
+      29.278
+    ],
+    "checked": 25,
+    "passed": 15
+  },
+  "craft": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 3,
+    "infoCount": 0,
+    "findings": [
+      {
+        "code": "first_frame_empty",
+        "severity": "warning",
+        "message": "Frame 0 shows only the background, and the first frame is the thumbnail on social players: have the title or key image already on screen at 0 s instead of entering from nothing; see references/review.md.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0
+      },
+      {
+        "code": "film_silent",
+        "severity": "warning",
+        "message": "This 31 s film has no sound source (no <audio>, no <video> with sound): add a music bed and sounds on the visible actions unless the person asked for silence; see references/sound.md.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0
+      },
+      {
+        "code": "line_unread",
+        "severity": "warning",
+        "message": "\"Annual plan · first properties\" (4 words) is on screen 1.04 s (±0.01 s), under its 1.27 s floor: hold it about 0.5 s + 0.3 s a word (1.70 s here) before it leaves or changes; see references/motion.md.",
+        "text": "Annual plan · first properties",
+        "selector": "#g-note",
+        "dataAttributes": {},
+        "sourceFile": "compositions/frames/06-free.html",
+        "bbox": {
+          "x": 100,
+          "y": 1312.16,
+          "width": 374.36,
+          "height": 34
+        },
+        "time": 24.734,
+        "words": 4,
+        "seconds": 1.039,
+        "floorSeconds": 1.275,
+        "measured": [
+          {
+            "time": 24.375,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 24.5,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 24.625,
+            "opacity": 0.27,
+            "heightPx": 34
+          },
+          {
+            "time": 24.75,
+            "opacity": 0.56,
+            "heightPx": 34
+          },
+          {
+            "time": 24.875,
+            "opacity": 0.77,
+            "heightPx": 34
+          },
+          {
+            "time": 25,
+            "opacity": 0.92,
+            "heightPx": 34
+          },
+          {
+            "time": 25.125,
+            "opacity": 0.98,
+            "heightPx": 34
+          },
+          {
+            "time": 25.375,
+            "opacity": 1,
+            "heightPx": 34
+          },
+          {
+            "time": 25.5,
+            "opacity": 1,
+            "heightPx": 34
+          },
+          {
+            "time": 25.625,
+            "opacity": 0.97,
+            "heightPx": 34
+          },
+          {
+            "time": 25.75,
+            "opacity": 0.59,
+            "heightPx": 34
+          },
+          {
+            "time": 25.875,
+            "opacity": 0.08,
+            "heightPx": 34
+          },
+          {
+            "time": 26,
+            "opacity": null,
+            "heightPx": null
+          },
+          {
+            "time": 26.125,
+            "opacity": null,
+            "heightPx": null
+          }
+        ]
+      }
+    ],
+    "enabled": true,
+    "step": 0.125,
+    "samples": 248
+  },
+  "audio": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 1,
+    "findings": [
+      {
+        "code": "audio_none",
+        "severity": "info",
+        "message": "The film has no sound: no clip in it plays audio.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0
+      }
+    ]
+  },
+  "hdr": {
+    "autoPromotion": null,
+    "inspection": "available"
+  },
+  "snapshots": {
+    "enabled": false,
+    "files": [],
+    "times": [],
+    "findingFiles": []
+  }
+}

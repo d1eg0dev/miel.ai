@@ -1,0 +1,68 @@
+<template>
+<div id="root" data-composition-id="03-calc" data-start="0" data-duration="8.5" data-width="1080" data-height="1920">
+<style>
+@font-face{font-family:'Inter';font-style:normal;font-weight:100 900;src:url("assets/fonts/captured-UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa1ZL7W0Q5nw.woff2") format('woff2');}
+#root{position:relative;width:1080px;height:1920px;overflow:hidden;font-family:'Inter',sans-serif;color:#141412}
+.f03calc-bg{position:absolute;inset:0;background:#FBFAF8}
+.f03calc-lab{font-size:22px;letter-spacing:6px;text-transform:uppercase;color:#8A7040;font-weight:500}
+.f03calc-hair{height:2px;background:#B69455;transform-origin:left center}
+.f03calc-l{font-weight:200} .f03calc-b{font-weight:600}
+
+#c-card{position:absolute;left:70px;right:70px;top:400px;background:#fff;border-radius:44px;box-shadow:0 50px 120px rgba(20,20,18,.10);padding:64px 64px 56px}
+.c-row{margin-bottom:46px}
+.c-top{display:flex;justify-content:space-between;align-items:baseline;font-size:30px;color:#4F4C47;font-weight:400}
+.c-val{font-size:44px;color:#141412;font-weight:600;letter-spacing:-1px}
+.c-track{position:relative;height:6px;border-radius:3px;background:#ECE9E3;margin-top:26px}
+.c-fill{position:absolute;left:0;top:0;bottom:0;border-radius:3px;background:#141412;transform-origin:left center}
+.c-knob{position:absolute;top:-15px;left:-18px;width:36px;height:36px;border-radius:50%;background:#fff;box-shadow:0 4px 14px rgba(0,0,0,.18),0 0 0 1px rgba(0,0,0,.05)}
+.c-chips{display:flex;gap:18px;margin-top:24px}
+.c-chip{flex:1;text-align:center;padding:20px 0;border-radius:22px;background:#F1EEE8;font-size:32px;font-weight:500;color:#4F4C47}
+#c-chip15{position:relative}
+#c-sel{position:absolute;inset:0;border-radius:22px;background:#141412}
+#c-chip15 span{position:relative}
+.c-sep{height:1px;background:#E4E1DB;margin:8px 0 40px}
+.c-out{display:flex;justify-content:space-between;align-items:baseline}
+.c-ol{font-size:30px;color:#4F4C47;max-width:520px;line-height:1.3}
+#c-lost{font-size:68px;font-weight:300;letter-spacing:-3px;color:#141412}
+#c-bpv{font-size:44px;font-weight:500;color:#141412}
+#c-keepbox{margin-top:36px;padding:38px 40px;border-radius:30px;background:#EDF1EF}
+#c-keep{font-size:110px;font-weight:300;letter-spacing:-4px;color:#2D5F56;line-height:1}
+#c-usd{font-size:40px;color:#2D5F56;font-weight:400;letter-spacing:1px}
+#c-keepl{font-size:28px;letter-spacing:5px;text-transform:uppercase;color:#2D5F56;font-weight:500;margin-bottom:14px}
+
+</style>
+<div id="f03calc-ground" class="clip f03calc-bg" data-start="0" data-duration="8.5" data-track-index="0"></div>
+<div id="f03calc-content" class="clip" data-start="0" data-duration="8.5" data-track-index="1" style="position:absolute;inset:0">
+<div id="c-card">
+<div class="c-row"><div class="c-top"><span>Your nightly rate</span><span class="c-val" id="c-rate">$0</span></div><div class="c-track"><div class="c-fill" id="c-f1" style="width:100%"></div><div class="c-knob" id="c-k1"></div></div></div>
+<div class="c-row"><div class="c-top"><span>Nights a month</span><span class="c-val" id="c-n">0</span></div><div class="c-track"><div class="c-fill" id="c-f2" style="width:100%"></div><div class="c-knob" id="c-k2"></div></div></div>
+<div class="c-row"><div class="c-top"><span>Platform commission</span></div><div class="c-chips"><div class="c-chip" id="c-chip15"><div id="c-sel"></div><span id="c-t15">15%</span></div><div class="c-chip">18%</div><div class="c-chip">20%</div></div></div>
+<div class="c-sep"></div>
+<div class="c-out" id="c-o1"><div class="c-ol">Goes on commission each year</div><div id="c-lost">$0</div></div>
+<div class="c-out" id="c-o2" style="margin-top:24px"><div class="c-ol">Booking Page, one year</div><div id="c-bpv">$795 USD</div></div>
+<div id="c-keepbox"><div id="c-keepl">You keep</div><div><span id="c-keep">$0</span><span id="c-usd"> USD</span></div></div>
+</div>
+</div>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.14.2/dist/gsap.min.js"></script>
+<script>
+(function(){
+window.__timelines=window.__timelines||{};
+const tl=gsap.timeline({paused:true});
+tl.fromTo("#c-card",{opacity:0,y:40},{opacity:1,y:0,duration:0.9,ease:"power3.out"},0);
+tl.fromTo("#c-f1",{scaleX:0},{scaleX:0.4,duration:1.1,ease:"power2.inOut"},0.6);tl.fromTo("#c-k1",{x:0},{x:0.4*812,duration:1.1,ease:"power2.inOut"},0.6);
+const r1={v:0};tl.fromTo(r1,{v:0},{v:200,duration:1.1,ease:"power2.out",onUpdate:()=>{const c=r1;document.querySelector("#c-rate").textContent="$"+Math.round(c.v).toLocaleString("en-US")}},0.6);
+tl.fromTo("#c-f2",{scaleX:0},{scaleX:0.33,duration:1.0,ease:"power2.inOut"},1.6);tl.fromTo("#c-k2",{x:0},{x:0.33*812,duration:1.0,ease:"power2.inOut"},1.6);
+const r2={v:0};tl.fromTo(r2,{v:0},{v:10,duration:1.0,ease:"power2.out",onUpdate:()=>{const c=r2;document.querySelector("#c-n").textContent=Math.round(c.v)}},1.6);
+tl.fromTo("#c-sel",{opacity:0,scale:0.9},{opacity:1,scale:1,duration:0.35,ease:"power2.out"},2.7);tl.fromTo("#c-t15",{color:"#4F4C47"},{color:"#FFFFFF",duration:0.3},2.7);
+tl.fromTo("#c-o1",{opacity:0},{opacity:1,duration:0.5},3.1);
+const r3={v:0};tl.fromTo(r3,{v:0},{v:3600,duration:1.5,ease:"power2.out",onUpdate:()=>{const c=r3;document.querySelector("#c-lost").textContent="$"+Math.round(c.v).toLocaleString("en-US")+" USD"}},3.2);
+tl.fromTo("#c-o2",{opacity:0,y:12},{opacity:1,y:0,duration:0.6,ease:"power2.out"},4.9);
+tl.fromTo("#c-keepbox",{opacity:0,y:20},{opacity:1,y:0,duration:0.7,ease:"power3.out"},5.6);
+const r4={v:0};tl.fromTo(r4,{v:0},{v:2805,duration:1.4,ease:"power2.out",onUpdate:()=>{const c=r4;document.querySelector("#c-keep").textContent="$"+Math.round(c.v).toLocaleString("en-US")}},5.8);
+tl.fromTo("#c-card",{scale:1},{scale:1.015,duration:8,ease:"none",immediateRender:false},0);
+
+window.__timelines["03-calc"]=tl;
+})();
+</script>
+</div>
+</template>

@@ -1,0 +1,32 @@
+<template>
+<div id="root" data-composition-id="04-yours" data-start="0" data-duration="4.5" data-width="1080" data-height="1920">
+<style>
+@font-face{font-family:'Inter';font-style:normal;font-weight:100 900;src:url("assets/fonts/captured-UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa1ZL7W0Q5nw.woff2") format('woff2');}
+#root{position:relative;width:1080px;height:1920px;overflow:hidden;font-family:'Inter',sans-serif;color:#141412}
+.f04yours-bg{position:absolute;inset:0;background:#FBFAF8}
+.f04yours-lab{font-size:22px;letter-spacing:6px;text-transform:uppercase;color:#8A7040;font-weight:500}
+.f04yours-hair{height:2px;background:#B69455;transform-origin:left center}
+.f04yours-l{font-weight:200} .f04yours-b{font-weight:600}
+
+#d-wrap{position:absolute;left:100px;right:100px;top:760px}
+.d-t{font-size:104px;letter-spacing:-3px;line-height:1.14}
+
+</style>
+<div id="f04yours-ground" class="clip f04yours-bg" data-start="0" data-duration="4.5" data-track-index="0"></div>
+<div id="f04yours-content" class="clip" data-start="0" data-duration="4.5" data-track-index="1" style="position:absolute;inset:0">
+<div id="d-wrap"><div class="d-t f04yours-l" id="d-1">Your page.</div><div class="d-t f04yours-l" id="d-2">Your guests.</div><div class="d-t f04yours-b" id="d-3">Zero commission.</div></div>
+</div>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.14.2/dist/gsap.min.js"></script>
+<script>
+(function(){
+window.__timelines=window.__timelines||{};
+const tl=gsap.timeline({paused:true});
+tl.fromTo("#d-1",{opacity:0,y:24},{opacity:1,y:0,duration:1.1,ease:"power3.out"},0.1);
+tl.fromTo("#d-2",{opacity:0,y:24},{opacity:1,y:0,duration:1.1,ease:"power3.out"},0.8);
+tl.fromTo("#d-3",{opacity:0,y:24},{opacity:1,y:0,duration:1.1,ease:"power3.out"},1.6);
+
+window.__timelines["04-yours"]=tl;
+})();
+</script>
+</div>
+</template>
